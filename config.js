@@ -1,0 +1,6 @@
+// এই ফাইলে শুধু একবার আপনার Supabase-এর দুটো মান বসান। পরে index.html বদলালেও এটা বদলাবে না।
+// Supabase > Project Settings > API থেকে: Project URL আর anon public key (service_role key কখনো নয়)
+window.TRACIFY = {
+  url: 'https://আপনার-প্রজেক্ট-রেফ.supabase.co',
+  key: 'আপনার-anon-public-key'
+};
